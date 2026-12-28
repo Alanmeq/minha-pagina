@@ -98,3 +98,14 @@
                 background-color: #e8eefc;
                 border-radius: 20px;
             }
+            @media (max-width: 600px) {
+                h1 {
+                    fint-size: 28px;
+                }
+                ul {flex-directon: column;
+                }
+                img {
+                    width: 150px;
+                    height: 150px;
+                }
+            }
