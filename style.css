@@ -102,7 +102,8 @@
                 h1 {
                     fint-size: 28px;
                 }
-                ul {flex-directon: column;
+                ul {
+                    flex-direction: column;
                 }
                 img {
                     width: 150px;
